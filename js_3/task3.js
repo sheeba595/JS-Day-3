@@ -1,0 +1,16 @@
+// Generate a random number between 1 and 10
+let randomNumber = Math.floor(Math.random() * 10) + 1;
+
+// User guess
+let userGuess = Number(prompt("Guess a number between 1 and 10:"));
+
+// Check the guess
+if (userGuess === randomNumber) {
+  console.log("🎉 Correct! You guessed the number.");
+} else if (userGuess > randomNumber) {
+  console.log("Too high! The number was " + randomNumber);
+} else if (userGuess < randomNumber) {
+  console.log("Too low! The number was " + randomNumber);
+} else {
+  console.log("Invalid input!");
+}
